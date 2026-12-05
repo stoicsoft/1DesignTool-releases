@@ -89,43 +89,41 @@ Recent releases:
 
 ## Screenshots
 
-**The demo.**
+<p align="center"><img src="images/home.jpg" alt="The 1DesignTool home screen: a brief box with agent, design system and variant pickers, above a grid of templates and the list of design conversations" width="100%"></p>
+<p align="center"><sub><b>Start with a brief.</b> Pick a template, an agent and a design system on the composer, and the project gets its own folder on your disk.</sub></p>
 
-[![Watch the 1DesignTool demo](https://img.youtube.com/vi/KALL3l06ffM/maxresdefault.jpg)](https://www.youtube.com/watch?v=KALL3l06ffM)
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="images/conversation.jpg" alt="A design conversation on the left beside a live typeset document in the result panel" width="380"><br><sub><b>Conversation and live result.</b> The agent's turns run on the left and the result stays live on the right at any viewport and zoom.</sub></td>
+    <td width="50%" valign="top"><img src="images/3d-website.jpg" alt="A kayak workshop website with an interactive clay-rendered hull in the result panel" width="380"><br><sub><b>Interactive 3D website.</b> A real web page with a 3D model you can turn, rendered live in the result panel.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/scene-inspector.jpg" alt="The 3D inspector with view modes, the parts tree, the selected part and GLB, PNG and OBJ export buttons" width="380"><br><sub><b>3D inspector.</b> Pick a part, switch between beauty, clay, silhouette, wireframe and explode views, and export GLB, PNG or OBJ.</sub></td>
+    <td width="50%" valign="top"><img src="images/mobile-app.jpg" alt="Three iPhone screens of a plant care app concept in the phone viewport" width="380"><br><sub><b>Mobile app.</b> A full iOS concept across three phone screens.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/ui-mockups.jpg" alt="Three macOS settings windows of a backup app concept laid out side by side" width="380"><br><sub><b>UI mockups.</b> Multi-window app concepts, laid out side by side.</sub></td>
+    <td width="50%" valign="top"><img src="images/wireframe.jpg" alt="A three-screen lo-fi checkout wireframe with numbered annotations" width="380"><br><sub><b>Wireframe.</b> Lo-fi flows with numbered annotations and step markers.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/document.jpg" alt="A typeset engineering RFC rendered in the result panel" width="380"><br><sub><b>Document.</b> Typeset pages that stay editable files in the project folder.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/09-coding-agents.jpg" alt="Settings, Agents: the coding agents found on this machine, such as Claude Code, Codex, Grok Build, Cursor Agent and OpenCode, with their versions, paths and Ready status" width="380"><br><sub><b>Coding agents.</b> Settings lists the coding agents found on your PATH with their versions and paths, with no API key to paste.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/10-point-and-comment.jpg" alt="Two comment pins on elements of a live page and the Comments panel with a Send to agent button" width="380"><br><sub><b>Point and say.</b> Pin a comment on any element in the preview and send it to the agent as the next change.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/11-variant-lanes.jpg" alt="Three design options, A, B and C, side by side in lanes with their direction, build time and a Compare button" width="380"><br><sub><b>Variants in lanes.</b> Several directions are built side by side, and you compare them before picking one.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/12-history-and-checks.jpg" alt="A design turn with its design checks for contrast, text size and hit targets, beside the History drawer with Restore and Fork for a version" width="380"><br><sub><b>Checks and history.</b> Each turn ends with design checks that pass or fail, and any version can be restored or forked from History.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/13-viewports.jpg" alt="The same page shown at narrow, medium and wide viewports side by side in the result panel" width="380"><br><sub><b>Viewports side by side.</b> Narrow, medium and wide widths of the same page at once.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/14-codebase-branch-review.jpg" alt="A Changes dialog comparing a worktree branch with main: one commit, two changed files and the diff of App.tsx" width="380"><br><sub><b>Your real codebase.</b> Edits land on an isolated branch, and you review the commits and diff before you merge them.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/15-mcp-caller-sign-in.jpg" alt="A design started over MCP from Claude Code, with the brief in the chat tagged with the caller's sign-in, beside the live result" width="380"><br><sub><b>MCP from another agent.</b> A design started from Claude Code over MCP, run on the calling agent's own sign-in.</sub></td>
+  </tr>
+</table>
 
-▶︎ **[Watch the demo](https://www.youtube.com/watch?v=KALL3l06ffM)**
-
-**Start with a brief.** A template sets the kit, the viewer and the check gate for the project; the agent and design system are picked right on the composer.
-
-![The 1DesignTool home screen: a brief box with agent, design system and variant pickers, above a grid of templates](images/home.jpg)
-
-**Watch it build, then keep talking.** The conversation runs on the left and the result stays live on the right: desktop, tablet or phone, at any zoom.
-
-![A design conversation beside a live document result](images/conversation.jpg)
-
-**Real web pages, not mockups of them.** An interactive 3D site, rendered live in the result panel.
-
-![A kayak workshop site with an interactive clay-rendered hull in the result panel](images/3d-website.jpg)
-
-**Inspect and export the scene.** Pick a part, focus it, pin a comment, switch between beauty, clay, silhouette, wireframe and explode views, then export GLB, PNG or OBJ.
-
-![The 3D inspector showing the parts tree, the selected part and GLB/PNG/OBJ export buttons](images/scene-inspector.jpg)
-
-**Phone screens.** The phone viewport with a full iOS concept across three screens.
-
-![Three iPhone screens of a plant care app concept](images/mobile-app.jpg)
-
-**Interface mockups.** Multi-window app concepts, laid out and annotated.
-
-![Three macOS settings windows of a backup app concept](images/ui-mockups.jpg)
-
-**Wireframes.** Lo-fi flows with numbered annotations and step markers.
-
-![A three-screen lo-fi checkout wireframe with annotations](images/wireframe.jpg)
-
-**Documents.** Typeset pages that stay editable files on your disk.
-
-![A typeset engineering RFC rendered in the result panel](images/document.jpg)
+<p align="center"><a href="https://www.youtube.com/watch?v=KALL3l06ffM"><b>Watch the demo</b></a> on YouTube.</p>
 
 ## Updates
 
