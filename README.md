@@ -32,14 +32,14 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.26.0](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.26.0)**, released December 7, 2026.
+**Latest: [v1.27.0](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.27.0)**, released December 7, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1DesignTool_1.26.0_aarch64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.26.0/1DesignTool_1.26.0_aarch64.dmg) | 48 MB |
-| macOS, Intel | [`1DesignTool_1.26.0_x64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.26.0/1DesignTool_1.26.0_x64.dmg) | 48 MB |
-| Windows installer | [`1DesignTool_1.26.0_x64-setup.exe`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.26.0/1DesignTool_1.26.0_x64-setup.exe) | 30 MB |
-| Windows, MSI (managed installs) | [`1DesignTool_1.26.0_x64_en-US.msi`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.26.0/1DesignTool_1.26.0_x64_en-US.msi) | 44 MB |
+| macOS, Apple silicon | [`1DesignTool_1.27.0_aarch64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.27.0/1DesignTool_1.27.0_aarch64.dmg) | 48 MB |
+| macOS, Intel | [`1DesignTool_1.27.0_x64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.27.0/1DesignTool_1.27.0_x64.dmg) | 49 MB |
+| Windows installer | [`1DesignTool_1.27.0_x64-setup.exe`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.27.0/1DesignTool_1.27.0_x64-setup.exe) | 30 MB |
+| Windows, MSI (managed installs) | [`1DesignTool_1.27.0_x64_en-US.msi`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.27.0/1DesignTool_1.27.0_x64_en-US.msi) | 44 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `aarch64` DMG for Apple silicon (M1 and later) or the `x64` DMG for Intel. The Mac app is signed and notarized by Apple. On Windows, use the setup `.exe`; the `.msi` is for managed deployment such as Group Policy or Intune. The Windows installers are not code-signed yet, so SmartScreen may warn the first time: choose **More info**, then **Run anyway**. The `.app.tar.gz` files are what the in-app updater downloads, not manual installs. There is no Linux build today.
@@ -47,13 +47,11 @@ On a Mac, pick the `aarch64` DMG for Apple silicon (M1 and later) or the `x64` D
 Older versions are on the [Releases](https://github.com/stoicsoft/1DesignTool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.26.0
+## What's new in 1.27.0
 
-- **Export a deck as editable PowerPoint.** Slides projects have a new Share → PowerPoint (.pptx) export.
-- **Rebuild a UI screenshot as an editable design.** The new Screenshot to code template takes a screenshot as the brief.
-- **Start from a Figma frame.** Paste a Figma frame link into the brief and the frame becomes the design's reference, the same way a screenshot does.
+- **Make images, clips and sound beds on your own endpoint.** Settings has a new Providers tab.
 
-[Full release notes](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.26.0)
+[Full release notes](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.27.0)
 <!-- /release:notes -->
 
 ## Features
