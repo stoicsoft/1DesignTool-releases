@@ -32,14 +32,14 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.25.0](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.25.0)**, released December 5, 2026.
+**Latest: [v1.26.0](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.26.0)**, released December 7, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1DesignTool_1.25.0_aarch64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.25.0/1DesignTool_1.25.0_aarch64.dmg) | 47 MB |
-| macOS, Intel | [`1DesignTool_1.25.0_x64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.25.0/1DesignTool_1.25.0_x64.dmg) | 48 MB |
-| Windows installer | [`1DesignTool_1.25.0_x64-setup.exe`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.25.0/1DesignTool_1.25.0_x64-setup.exe) | 30 MB |
-| Windows, MSI (managed installs) | [`1DesignTool_1.25.0_x64_en-US.msi`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.25.0/1DesignTool_1.25.0_x64_en-US.msi) | 43 MB |
+| macOS, Apple silicon | [`1DesignTool_1.26.0_aarch64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.26.0/1DesignTool_1.26.0_aarch64.dmg) | 48 MB |
+| macOS, Intel | [`1DesignTool_1.26.0_x64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.26.0/1DesignTool_1.26.0_x64.dmg) | 48 MB |
+| Windows installer | [`1DesignTool_1.26.0_x64-setup.exe`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.26.0/1DesignTool_1.26.0_x64-setup.exe) | 30 MB |
+| Windows, MSI (managed installs) | [`1DesignTool_1.26.0_x64_en-US.msi`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.26.0/1DesignTool_1.26.0_x64_en-US.msi) | 44 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `aarch64` DMG for Apple silicon (M1 and later) or the `x64` DMG for Intel. The Mac app is signed and notarized by Apple. On Windows, use the setup `.exe`; the `.msi` is for managed deployment such as Group Policy or Intune. The Windows installers are not code-signed yet, so SmartScreen may warn the first time: choose **More info**, then **Run anyway**. The `.app.tar.gz` files are what the in-app updater downloads, not manual installs. There is no Linux build today.
@@ -47,21 +47,13 @@ On a Mac, pick the `aarch64` DMG for Apple silicon (M1 and later) or the `x64` D
 Older versions are on the [Releases](https://github.com/stoicsoft/1DesignTool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.25.0
+## What's new in 1.26.0
 
-- **Updates download by themselves.** When 1DesignTool finds a new version, it downloads it in the background and installs it when you quit. **Restart to update** installs it at once.
-- **Only versions you can use.** A version you skipped, or one your license does not cover, is never downloaded.
-- **Your choice.** Turn it off in Settings → Updates → Download updates automatically.
-- **More frequent checks.** While the app stays open, it looks for updates every 6 hours.
-- **On a Mac,** it downloads by itself only when 1DesignTool can be updated without asking for your password; otherwise, install from the update dialog as before.
+- **Export a deck as editable PowerPoint.** Slides projects have a new Share → PowerPoint (.pptx) export.
+- **Rebuild a UI screenshot as an editable design.** The new Screenshot to code template takes a screenshot as the brief.
+- **Start from a Figma frame.** Paste a Figma frame link into the brief and the frame becomes the design's reference, the same way a screenshot does.
 
-Recent releases:
-
-- **1.24.3:** Mistral Vibe and DeepSeek Harness join the agent picker. The MCP entry agents use is now `stoicsoft_1designtool`, and existing `onedesigntool` entries move over by themselves, with backups.
-- **1.23.0:** an outside agent calling 1DesignTool over MCP can run the design on its own sign-in (Claude Code, Codex or Cursor Agent).
-- **1.22.0:** 1MarketingTool can ask 1DesignTool for a campaign's thumbnails, artwork and character looks (Beta).
-
-[Full release notes](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.25.0)
+[Full release notes](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.26.0)
 <!-- /release:notes -->
 
 ## Features
