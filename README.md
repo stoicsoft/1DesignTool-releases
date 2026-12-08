@@ -32,14 +32,14 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.27.0](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.27.0)**, released December 7, 2026.
+**Latest: [v1.27.1](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.27.1)**, released December 8, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1DesignTool_1.27.0_aarch64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.27.0/1DesignTool_1.27.0_aarch64.dmg) | 48 MB |
-| macOS, Intel | [`1DesignTool_1.27.0_x64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.27.0/1DesignTool_1.27.0_x64.dmg) | 49 MB |
-| Windows installer | [`1DesignTool_1.27.0_x64-setup.exe`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.27.0/1DesignTool_1.27.0_x64-setup.exe) | 30 MB |
-| Windows, MSI (managed installs) | [`1DesignTool_1.27.0_x64_en-US.msi`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.27.0/1DesignTool_1.27.0_x64_en-US.msi) | 44 MB |
+| macOS, Apple silicon | [`1DesignTool_1.27.1_aarch64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.27.1/1DesignTool_1.27.1_aarch64.dmg) | 48 MB |
+| macOS, Intel | [`1DesignTool_1.27.1_x64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.27.1/1DesignTool_1.27.1_x64.dmg) | 49 MB |
+| Windows installer | [`1DesignTool_1.27.1_x64-setup.exe`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.27.1/1DesignTool_1.27.1_x64-setup.exe) | 30 MB |
+| Windows, MSI (managed installs) | [`1DesignTool_1.27.1_x64_en-US.msi`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.27.1/1DesignTool_1.27.1_x64_en-US.msi) | 44 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `aarch64` DMG for Apple silicon (M1 and later) or the `x64` DMG for Intel. The Mac app is signed and notarized by Apple. On Windows, use the setup `.exe`; the `.msi` is for managed deployment such as Group Policy or Intune. The Windows installers are not code-signed yet, so SmartScreen may warn the first time: choose **More info**, then **Run anyway**. The `.app.tar.gz` files are what the in-app updater downloads, not manual installs. There is no Linux build today.
@@ -47,11 +47,15 @@ On a Mac, pick the `aarch64` DMG for Apple silicon (M1 and later) or the `x64` D
 Older versions are on the [Releases](https://github.com/stoicsoft/1DesignTool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.27.0
+## What's new in 1.27.1
 
-- **Make images, clips and sound beds on your own endpoint.** Settings has a new Providers tab.
+- **OpenCode 2 turns no longer stop at the start.** With OpenCode 2 installed, every OpenCode turn ended as soon as it began, because 1DesignTool started it with options only OpenCode 1 understands.
+- **On OpenCode 2, an effort needs a model.** OpenCode 2 takes the effort as part of the model, so it can't be sent on its own.
+- **OpenCode installed only as `opencode2` is found.** OpenCode 2's npm beta installs the command `opencode2` and no `opencode`.
+- **OpenCode 2's studio tool calls show their real names.** OpenCode 2 runs the studio tools through a single code step, so the activity feed read "Using execute" and the design steps never lit up.
+- **Designing inside a codebase on its own branch works on Windows again.** When you opened a repo with "Edit on an isolated branch" ticked, the preview stayed blank and Build mode said the dev server couldn't be reached.
 
-[Full release notes](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.27.0)
+[Full release notes](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.27.1)
 <!-- /release:notes -->
 
 ## Features
