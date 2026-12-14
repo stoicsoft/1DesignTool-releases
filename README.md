@@ -32,14 +32,14 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.28.0](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.28.0)**, released December 13, 2026.
+**Latest: [v1.29.0](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.29.0)**, released December 14, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1DesignTool_1.28.0_aarch64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.28.0/1DesignTool_1.28.0_aarch64.dmg) | 48 MB |
-| macOS, Intel | [`1DesignTool_1.28.0_x64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.28.0/1DesignTool_1.28.0_x64.dmg) | 49 MB |
-| Windows installer | [`1DesignTool_1.28.0_x64-setup.exe`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.28.0/1DesignTool_1.28.0_x64-setup.exe) | 31 MB |
-| Windows, MSI (managed installs) | [`1DesignTool_1.28.0_x64_en-US.msi`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.28.0/1DesignTool_1.28.0_x64_en-US.msi) | 44 MB |
+| macOS, Apple silicon | [`1DesignTool_1.29.0_aarch64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.29.0/1DesignTool_1.29.0_aarch64.dmg) | 48 MB |
+| macOS, Intel | [`1DesignTool_1.29.0_x64.dmg`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.29.0/1DesignTool_1.29.0_x64.dmg) | 49 MB |
+| Windows installer | [`1DesignTool_1.29.0_x64-setup.exe`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.29.0/1DesignTool_1.29.0_x64-setup.exe) | 31 MB |
+| Windows, MSI (managed installs) | [`1DesignTool_1.29.0_x64_en-US.msi`](https://github.com/stoicsoft/1DesignTool-releases/releases/download/v1.29.0/1DesignTool_1.29.0_x64_en-US.msi) | 44 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `aarch64` DMG for Apple silicon (M1 and later) or the `x64` DMG for Intel. The Mac app is signed and notarized by Apple. On Windows, use the setup `.exe`; the `.msi` is for managed deployment such as Group Policy or Intune. The Windows installers are not code-signed yet, so SmartScreen may warn the first time: choose **More info**, then **Run anyway**. The `.app.tar.gz` files are what the in-app updater downloads, not manual installs. There is no Linux build today.
@@ -47,16 +47,15 @@ On a Mac, pick the `aarch64` DMG for Apple silicon (M1 and later) or the `x64` D
 Older versions are on the [Releases](https://github.com/stoicsoft/1DesignTool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.28.0
+## What's new in 1.29.0
 
-- **Phone Link: your designs on your phone.** Pair the 1DesignTool app for iPhone or Android once, and Send to phone puts a design on it in seconds, straight over your Wi-Fi.
-- **Send to phone from the preview, the Share menu or Home.** The phone button above the preview, Share → Send to phone and a design's ⋯ menu in the Home list all open the same panel.
-- **Pair a phone with a code.** Pair a phone, in the Send to phone panel or in Settings → Phones, shows a QR code for the phone to scan and a security code to compare on both screens.
-- **Settings → Phones.** Turn Phone Link on or off, name this computer as phones see it, see each paired phone and when it was last seen, forget one, choose whether phones…
-- **Phones can browse every design.** With browsing on, the phone app lists every design project on this computer and opens any of them.
-- **Photos and files from your phone.** A file sent from the phone lands in the From phone folder, with a notice to Attach to chat or Show in folder.
+- **Share link, in private beta.** Share → Share link… puts a read-only copy of a design at its own web address, so you can send a link instead of a folder or screenshots.
+- **See what goes up before it does.** The Share dialog shows the version the link is pinned to, how many files it holds, how much of that is new and how much of your storage it uses.
+- **Share this version.** The version chip's menu has Share this version…, for a link pinned to that version.
+- **Settings → Sharing.** Turn sharing on or off, sign in with your StoicSoft account (the one you use for feedback and chat) using a 6-digit code sent to your email, see your…
+- **Nothing is shared until you share it.** Sharing is off until you turn it on in Settings → Sharing, and 1DesignTool sends nothing to the share service before that.
 
-[Full release notes](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.28.0)
+[Full release notes](https://github.com/stoicsoft/1DesignTool-releases/releases/tag/v1.29.0)
 <!-- /release:notes -->
 
 ## Features
